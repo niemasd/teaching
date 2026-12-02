@@ -41,11 +41,15 @@ Note that many of the books listed below are available for free as eBooks and au
 * ⭐ **[*From Bedrooms to Billions: The Playstation Revolution*](https://www.imdb.com/title/tt5843300)**
 * ⭐ **[*Game Changers*](https://www.imdb.com/title/tt34238877)**
 * [*Gameloading: Rise of the Indies*](http://www.imdb.com/title/tt4417906)
+* [*Gameplay: The Story of the Videogame Revolution*](http://www.imdb.com/title/tt2355601)
 * [*GoldenEra*](https://www.imdb.com/title/tt11753760)
 * [*GTFO: Get the F&#% Out*](https://www.imdb.com/title/tt3891970)
+* [*Hideo Kojima: Connecting Worlds*](http://www.imdb.com/title/tt26739107)
 * ⭐ **[*High Score*](https://www.imdb.com/title/tt12759400)**
 * [*Indie Game: The Movie*](https://www.imdb.com/title/tt1942884)
+* [*Indie Game 2: Life After*](http://www.imdb.com/title/tt5998218)
 * [*Insert Coin*](https://www.imdb.com/title/tt11916218)
+* [*Kaz: Pushing the Virtual Divide*](http://www.imdb.com/title/tt3204140)
 * [*King of Kong, The: A Fistful of Quarters*](https://www.imdb.com/title/tt0923752)
 * ⭐ **[*Legendary Games Chronicle: Final Fantasy*](https://www3.nhk.or.jp/nhkworld/en/shows/final-fantasy)**
 * [*Lost Arcade, The*](http://www.imdb.com/title/tt3780754)
@@ -54,6 +58,8 @@ Note that many of the books listed below are available for free as eBooks and au
 * ⭐ **[*Power On: The Story of Xbox*](https://www.imdb.com/title/tt16383352)**
 * ⭐ **[*Pretending I'm a Superman: The Tony Hawk Video Game Story*](https://www.imdb.com/title/tt11698280)**
 * [*Remarkable Life of Ibelin, The*](https://www.imdb.com/title/tt19811010)
+* [*Road to Eternity, The*](http://www.imdb.com/title/tt4631044)
+* [*She Got Game: A Video Game Documentary*](http://www.imdb.com/title/tt3425220)
 * [*Video Games: The Movie*](https://www.imdb.com/title/tt3214002)
 * [*World 1-1*](http://www.imdb.com/title/tt3316370)
 
