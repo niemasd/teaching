@@ -15,7 +15,7 @@ Note that many of the books listed below are available for free as eBooks and au
 * [*Greatest Stories Ever Played, The: Video Games and the Evolution of Storytelling*](https://www.goodreads.com/book/show/56978095-the-greatest-stories-ever-played) — [Dustin Hansen](https://www.goodreads.com/author/show/14742049.Dustin_Hansen)
 * [*Hackers: Heroes of the Computer Revolution*](https://www.goodreads.com/book/show/56829.Hackers) — [Steven Levy](https://www.goodreads.com/author/show/32131.Steven_Levy)
 * [*History of the Future, The: Oculus, Facebook, and the Revolution That Swept Virtual Reality*](https://www.goodreads.com/book/show/34017056-the-history-of-the-future) — [Steven Levy](https://www.goodreads.com/author/show/32131.Steven_Levy)
-* [*The Hivemind Swarmed: Conversations on Gamergate, the Aftermath, and the Quest for a Safer Internet*](https://www.goodreads.com/en/book/show/203556329-the-hivemind-swarmed) — [David Wolinsky](https://www.goodreads.com/author/show/50002962.David_Wolinsky)
+* [*Hivemind Swarmed, The: Conversations on Gamergate, the Aftermath, and the Quest for a Safer Internet*](https://www.goodreads.com/en/book/show/203556329-the-hivemind-swarmed) — [David Wolinsky](https://www.goodreads.com/author/show/50002962.David_Wolinsky)
 * [*Monster Kids: How Pokémon Taught a Generation to Catch Them All*](https://www.goodreads.com/book/show/60324166-monster-kids) — [Daniel Dockery](https://www.goodreads.com/author/show/22210656.Daniel_Dockery)
 * [*Moral Combat: Why the War on Violent Video Games Is Wrong*](https://www.goodreads.com/book/show/31213161-moral-combat) — [Patrick M. Markey](https://www.goodreads.com/author/show/15515443.Patrick_M_Markey) and [Christopher J. Ferguson](https://www.goodreads.com/author/show/2018780.Christopher_J_Ferguson)
 * [*Play Nice: The Rise, Fall, and Future of Blizzard Entertainment*](https://www.goodreads.com/book/show/207567968-play-nice) — [Jason Schreier](https://www.goodreads.com/author/show/16222011.Jason_Schreier)
@@ -29,25 +29,33 @@ Note that many of the books listed below are available for free as eBooks and au
 * ⭐ **[*Super Nintendo: The Game-Changing Company That Unlocked the Power of Play*](https://www.goodreads.com/book/show/233717141-super-nintendo) — [Keza MacDonald](https://www.goodreads.com/author/show/5065542.Keza_MacDonald)**
 
 # Documentaries
+* [*All Work All Play: The Pursuit of eSports Glory Live*](http://www.imdb.com/title/tt4654328)
 * [*Atari: Game Over*](https://www.imdb.com/title/tt3715406)
+* [*Beep: A Documentary History of Game Sound*](http://www.imdb.com/title/tt5371622)
 * [*Commodore Story, The*](https://www.imdb.com/title/tt6541512)
 * ⭐ **[*Console Wars*](https://www.imdb.com/title/tt5215462)**
+* [*Easy to Learn, Hard to Master: The Fate of Atari*](http://www.imdb.com/title/tt6585674)
 * [*FPS: First Person Shooter*](https://www.imdb.com/title/tt28681130)
 * [*From Bedrooms to Billions*](https://www.imdb.com/title/tt2404567)
 * [*From Bedrooms to Billions: The Amiga Years!*](https://www.imdb.com/title/tt4603210)
 * ⭐ **[*From Bedrooms to Billions: The Playstation Revolution*](https://www.imdb.com/title/tt5843300)**
 * ⭐ **[*Game Changers*](https://www.imdb.com/title/tt34238877)**
+* [*Gameloading: Rise of the Indies*](http://www.imdb.com/title/tt4417906)
 * [*GoldenEra*](https://www.imdb.com/title/tt11753760)
+* [*GTFO: Get the F&#% Out*](https://www.imdb.com/title/tt3891970)
 * ⭐ **[*High Score*](https://www.imdb.com/title/tt12759400)**
 * [*Indie Game: The Movie*](https://www.imdb.com/title/tt1942884)
 * [*Insert Coin*](https://www.imdb.com/title/tt11916218)
 * [*King of Kong, The: A Fistful of Quarters*](https://www.imdb.com/title/tt0923752)
 * ⭐ **[*Legendary Games Chronicle: Final Fantasy*](https://www3.nhk.or.jp/nhkworld/en/shows/final-fantasy)**
+* [*Lost Arcade, The*](http://www.imdb.com/title/tt3780754)
 * [*Minecraft: The Story of Mojang*](https://www.imdb.com/title/tt2087878)
+* [*Power of Glove, The*](http://www.imdb.com/title/tt3509078)
 * ⭐ **[*Power On: The Story of Xbox*](https://www.imdb.com/title/tt16383352)**
 * ⭐ **[*Pretending I'm a Superman: The Tony Hawk Video Game Story*](https://www.imdb.com/title/tt11698280)**
 * [*Remarkable Life of Ibelin, The*](https://www.imdb.com/title/tt19811010)
 * [*Video Games: The Movie*](https://www.imdb.com/title/tt3214002)
+* [*World 1-1*](http://www.imdb.com/title/tt3316370)
 
 # YouTube Channels
 * [Ahoy](https://www.youtube.com/@XboxAhoy)
